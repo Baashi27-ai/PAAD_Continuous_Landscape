@@ -1,0 +1,77 @@
+
+================================================================================
+X1 — EFFECTIVE ENERGY-LIKE SCORE
+VALIDATION REPORT
+================================================================================
+
+Date: 2026-08-13 14:40:41
+Samples: 178
+Method: Continuous landscape + normalized entropy
+
+DATA ALIGNMENT
+--------------------------------------------------------------------------------
+State space samples: 178
+Hallmark samples: 178
+Common samples: 178
+Alignment status: ✅ PASSED
+
+EFFECTIVE ENERGY PARAMETERS
+--------------------------------------------------------------------------------
+Formula: E_eff = Z(-log(density)) + Z(entropy_norm)
+Density component: E_density = -log(density)
+Entropy normalization: softmax + max_entropy normalization
+
+E_density range: [-2.0834, -1.0486]
+E_density_z range: [-6.0685, 0.3612]
+Entropy_norm range: [0.9991, 0.9998]
+Entropy_z range: [-4.1132, 1.4111]
+Effective energy range: [-9.1706, 1.7724]
+Effective energy mean: -0.0000
+
+S4 VS NON-S4 COMPARISON
+--------------------------------------------------------------------------------
+S4 effective energy: mean = -0.0028, std = 1.0131
+Non-S4 effective energy: mean = 0.0007, std = 1.7052
+Difference: -0.0035
+
+Statistical tests:
+  Welch t-test: t = -0.0155, p = 0.987632
+  Mann-Whitney U: u = 2179.0000, p = 0.172746
+  Cohen's d: -0.002
+
+SADDLE POINTS
+--------------------------------------------------------------------------------
+Method: Hessian eigenvalue analysis
+Candidate saddle-like features: 1116
+Energy range: -31.5904 to 2.4876 if len(candidate_saddles) > 0 else 'N/A'
+
+ALPHA SENSITIVITY
+--------------------------------------------------------------------------------
+alpha = 0.0: energy mean = -0.0000
+alpha = 0.5: energy mean = -0.0000
+alpha = 1.0: energy mean = -0.0000
+alpha = 2.0: energy mean = -0.0000
+
+VALIDATION STATUS
+--------------------------------------------------------------------------------
+[OK] Sample alignment verified
+[OK] Entropy computed using softmax
+[OK] Components Z-score normalized
+[OK] Effective energy computed
+[OK] Candidate saddle-like features identified
+[OK] S4 vs Non-S4 comparison completed
+[OK] Effect size (Cohen's d) calculated
+[OK] Alpha sensitivity analysis completed
+[OK] Visualizations generated
+[OK] All outputs saved
+
+INTERPRETATION
+--------------------------------------------------------------------------------
+⚠️ S4 effective energy difference is NOT statistically significant
+Effect size: Cohen's d = -0.002 (small)
+This is an exploratory effective energy score, not a physical energy.
+Further validation required for biological interpretation.
+
+RECOMMENDATION
+--------------------------------------------------------------------------------
+Proceed to X2 (Continuous Transitions)

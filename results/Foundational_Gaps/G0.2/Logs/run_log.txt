@@ -1,0 +1,65 @@
+[2026-08-11 07:49:53] ================================================================================
+[2026-08-11 07:49:53] G0.2 — k VALIDATION (PAAD) - FIXED
+[2026-08-11 07:49:53] ================================================================================
+[2026-08-11 07:49:53] 
+[1] Loading PAAD fused matrix...
+[2026-08-11 07:49:54]     Loaded 324 samples x 5060 features
+[2026-08-11 07:49:54]     NaN values: 725079 (44.23%)
+[2026-08-11 07:49:54]     Imputing NaN values with column means...
+[2026-08-11 07:49:54]     NaN imputation complete
+[2026-08-11 07:49:54]     Final shape: (324, 5060)
+[2026-08-11 07:49:54] 
+[2] PCA reduction (50 components)...
+[2026-08-11 07:49:55]     PCA shape: (324, 50)
+[2026-08-11 07:49:55]     Explained variance: 0.9529
+[2026-08-11 07:49:55] 
+[3] Computing elbow and silhouette...
+[2026-08-11 07:49:57]     k= 2: inertia=406534, silhouette=0.9585
+[2026-08-11 07:49:57]     k= 3: inertia=331753, silhouette=0.6229
+[2026-08-11 07:49:57]     k= 4: inertia=303822, silhouette=0.6231
+[2026-08-11 07:49:57]     k= 5: inertia=280229, silhouette=0.3371
+[2026-08-11 07:49:57]     k= 6: inertia=260818, silhouette=0.3508
+[2026-08-11 07:49:57]     k= 7: inertia=249961, silhouette=0.3468
+[2026-08-11 07:49:57]     k= 8: inertia=236074, silhouette=0.3497
+[2026-08-11 07:49:57]     k= 9: inertia=228155, silhouette=0.3547
+[2026-08-11 07:49:57]     k=10: inertia=213324, silhouette=0.3642
+[2026-08-11 07:49:57] 
+[4] Computing Gap Statistic (10 references)...
+[2026-08-11 07:50:01]     Gap optimal k: 1
+[2026-08-11 07:50:01] 
+[5] Computing bootstrap stability (20 samples)...
+[2026-08-11 07:50:01]     k= 2: stability=292510.0603 +/- 281116.6926
+[2026-08-11 07:50:02]     k= 3: stability=271592.2088 +/- 171883.5346
+[2026-08-11 07:50:03]     k= 4: stability=177923.9927 +/- 136616.3969
+[2026-08-11 07:50:04]     k= 5: stability=153857.9512 +/- 106633.6321
+[2026-08-11 07:50:05]     k= 6: stability=128359.7043 +/- 88895.5244
+[2026-08-11 07:50:07]     k= 7: stability=102805.6689 +/- 78163.2112
+[2026-08-11 07:50:08]     k= 8: stability=111698.9719 +/- 60349.1521
+[2026-08-11 07:50:09]     k= 9: stability=80657.2746 +/- 60078.8247
+[2026-08-11 07:50:11]     k=10: stability=79130.8736 +/- 52888.7617
+[2026-08-11 07:50:11] 
+[6] Determining optimal k...
+[2026-08-11 07:50:11] 
+    Optimal k by Elbow:        6
+[2026-08-11 07:50:11]     Optimal k by Silhouette:   2
+[2026-08-11 07:50:11]     Optimal k by Gap Statistic: 1
+[2026-08-11 07:50:11]     Optimal k by Bootstrap:    2
+[2026-08-11 07:50:11] 
+    CONSENSUS optimal k: 2
+[2026-08-11 07:50:11] 
+[7] Saving results...
+[2026-08-11 07:50:11]     Results saved
+[2026-08-11 07:50:11] 
+[8] Generating figures...
+[2026-08-11 07:50:14]     Figure saved
+[2026-08-11 07:50:14] 
+[9] Generating report...
+[2026-08-11 07:50:14]     Report saved
+[2026-08-11 07:50:14] 
+================================================================================
+[2026-08-11 07:50:14] G0.2 — k VALIDATION COMPLETE (PAAD) - FIXED
+[2026-08-11 07:50:14] ================================================================================
+[2026-08-11 07:50:14] 
+CONSENSUS OPTIMAL k: 2
+[2026-08-11 07:50:14] 
+Results saved to: D:/Baashi/PAAD_Physics_Layer\GapFixing_PAAD/Phase0_Foundational/G0.2_k_Validation/Results

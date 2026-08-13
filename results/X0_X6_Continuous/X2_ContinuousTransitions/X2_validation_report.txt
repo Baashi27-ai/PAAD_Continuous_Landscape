@@ -1,0 +1,79 @@
+
+================================================================================
+X2 — CONTINUOUS MOVEMENT DYNAMICS
+VALIDATION REPORT
+================================================================================
+
+Date: 2026-08-13 15:02:00
+Samples: 178
+Method: Energy gradient + pseudotime ranking
+Energy column: 'effective_energy'
+
+DATA ALIGNMENT
+--------------------------------------------------------------------------------
+State space samples: 178
+Energy samples: 178
+Merged samples: 178
+Alignment status: ✅ PASSED
+
+MOVEMENT VECTORS
+--------------------------------------------------------------------------------
+Movement magnitude range: [0.0314, 7.7452]
+Movement magnitude mean: 0.7904
+Movement magnitude std: 1.1670
+
+FLOW LINES
+--------------------------------------------------------------------------------
+Number of flow lines: 30
+Total points: 3030
+
+PSEUDOTIME
+--------------------------------------------------------------------------------
+Pseudotime range: [0.0000, 0.9944]
+Pseudotime mean: 0.4972
+Pseudotime std: 0.2887
+
+S4 MOVEMENT ANALYSIS
+--------------------------------------------------------------------------------
+S4 movement magnitude: mean = 0.6039, std = 0.5822
+Non-S4 movement magnitude: mean = 0.8376, std = 1.2744
+Movement difference: -0.2337
+
+Statistical tests:
+  Welch t-test: t = -1.6185, p = 0.108062
+  Mann-Whitney U: u = 2541.0000, p = 0.958123
+  Cohen's d: -0.200
+
+S4 pseudotime: mean = 0.4384
+Non-S4 pseudotime: mean = 0.5121
+Pseudotime difference: -0.0737
+
+Statistical tests (pseudotime):
+  Welch t-test: t = -1.5498, p = 0.126053
+  Mann-Whitney U: u = 2179.0000, p = 0.172746
+  Cohen's d: -0.257
+
+VALIDATION STATUS
+--------------------------------------------------------------------------------
+[OK] X0 and X1 data loaded and aligned
+[OK] Movement vectors computed
+[OK] Flow lines generated
+[OK] Pseudotime constructed
+[OK] S4 movement analysis with complete statistics
+[OK] Visualizations generated
+[OK] All outputs saved
+
+INTERPRETATION
+--------------------------------------------------------------------------------
+Movement magnitude: ⚠️ S4 movement not significantly different
+Effect size: Cohen's d = -0.200 (small)
+Pseudotime: ⚠️ S4 pseudotime not significantly different
+
+IMPORTANT LIMITATION:
+- These are COMPUTATIONALLY INFERRED movements from static cross-sectional data
+- Not observed trajectories over time
+- Should be interpreted as "candidate movement direction" not "actual tumor evolution"
+
+RECOMMENDATION
+--------------------------------------------------------------------------------
+Proceed to X3 (Drug Forces) or X4 (Landscape Biology)

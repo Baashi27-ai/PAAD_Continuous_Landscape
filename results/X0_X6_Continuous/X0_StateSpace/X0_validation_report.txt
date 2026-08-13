@@ -1,0 +1,85 @@
+
+================================================================================
+X0 — STATE-SPACE CONSTRUCTION (CONTINUOUS)
+VALIDATION REPORT
+================================================================================
+
+Date: 2026-08-11 19:26:06
+Samples: 178
+Genes: 4682
+PCA components: 50
+PCA explained variance: 83.20%
+
+UMAP PARAMETERS
+--------------------------------------------------------------------------------
+n_neighbors: 15
+n_components: 3
+metric: cosine
+min_dist: 0.1
+spread: 1.0
+random_state: 42
+
+KDE PARAMETERS
+--------------------------------------------------------------------------------
+kernel: gaussian
+optimal bandwidth: 0.0500
+density range: [2.8536, 8.0315]
+density mean: 3.0747
+
+DENSITY PEAKS
+--------------------------------------------------------------------------------
+Number of peaks: 32
+Peak 1: density = 8.2068 at (8.620, 3.875, 1.375)
+Peak 2: density = 5.0520 at (4.262, 6.465, 4.830)
+Peak 3: density = 4.3815 at (6.387, 6.234, 7.391)
+Peak 4: density = 4.3756 at (6.631, 6.244, 7.651)
+Peak 5: density = 3.3885 at (8.709, 4.099, 1.152)
+Peak 6: density = 3.0409 at (10.632, 4.469, 5.176)
+Peak 7: density = 2.9154 at (3.830, 5.582, 5.558)
+Peak 8: density = 2.9066 at (6.493, 5.671, 6.728)
+Peak 9: density = 2.8834 at (6.026, 6.101, 5.497)
+Peak 10: density = 2.8565 at (5.703, 5.165, 5.428)
+Peak 11: density = 2.8557 at (8.408, 6.077, 7.929)
+Peak 12: density = 2.8555 at (9.307, 4.095, 6.977)
+Peak 13: density = 2.8553 at (6.258, 5.979, 5.310)
+Peak 14: density = 2.8551 at (3.489, 6.275, 5.650)
+Peak 15: density = 2.8550 at (5.856, 6.143, 5.052)
+Peak 16: density = 2.8545 at (10.433, 4.679, 5.495)
+Peak 17: density = 2.8539 at (10.358, 4.387, 5.830)
+Peak 18: density = 2.8539 at (8.131, 4.614, 6.347)
+Peak 19: density = 2.8538 at (7.231, 6.103, 8.010)
+Peak 20: density = 2.8537 at (7.692, 6.128, 8.086)
+Peak 21: density = 2.8536 at (5.474, 6.982, 5.244)
+Peak 22: density = 2.8536 at (9.085, 4.204, 6.579)
+Peak 23: density = 2.8536 at (6.012, 5.339, 5.467)
+Peak 24: density = 2.8536 at (6.544, 5.792, 5.630)
+Peak 25: density = 2.8536 at (5.900, 6.655, 5.560)
+Peak 26: density = 2.8536 at (5.991, 6.454, 5.859)
+Peak 27: density = 2.8536 at (4.112, 5.985, 5.792)
+Peak 28: density = 2.8536 at (7.028, 5.029, 6.962)
+Peak 29: density = 2.8536 at (5.216, 5.058, 5.500)
+Peak 30: density = 2.8536 at (7.768, 4.895, 6.548)
+Peak 31: density = 2.8536 at (6.116, 5.856, 6.188)
+Peak 32: density = 0.0000 at (5.272, 3.538, 5.549)
+
+S4 MAPPING
+--------------------------------------------------------------------------------
+S4 samples: 36 (100.0%)
+S4 mean density: 2.9734
+Non-S4 mean density: 3.1003
+Density difference: -0.1270
+
+VALIDATION STATUS
+--------------------------------------------------------------------------------
+[OK] TCGA expression loaded (178 samples × 4682 genes)
+[OK] S4 labels merged successfully
+[OK] UMAP embedding successful (178 samples × 3D)
+[OK] KDE density estimation successful (bandwidth = 0.0500)
+[OK] Density peaks identified (32 peaks)
+[OK] S4 mapping completed
+[OK] Visualizations generated
+[OK] All outputs saved
+
+RECOMMENDATION
+--------------------------------------------------------------------------------
+Proceed to X1 (Energy Landscape)

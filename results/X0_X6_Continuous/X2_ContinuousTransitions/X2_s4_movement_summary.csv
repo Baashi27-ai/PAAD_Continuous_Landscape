@@ -1,0 +1,17 @@
+metric,value
+S4 count,36
+Non-S4 count,142
+S4 movement magnitude mean,0.6039
+S4 movement magnitude std,0.5822
+Non-S4 movement magnitude mean,0.8376
+Non-S4 movement magnitude std,1.2744
+Movement magnitude difference,-0.2337
+Welch t-test p-value,0.108062
+Mann-Whitney U p-value,0.958123
+Cohen's d,-0.200
+S4 pseudotime mean,0.4384
+Non-S4 pseudotime mean,0.5121
+Pseudotime difference,-0.0737
+Pseudotime Welch t-test p-value,0.126053
+Pseudotime Mann-Whitney U p-value,0.172746
+Pseudotime Cohen's d,-0.257

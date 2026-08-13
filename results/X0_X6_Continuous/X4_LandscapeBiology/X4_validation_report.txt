@@ -1,0 +1,82 @@
+
+================================================================================
+X4 — LANDSCAPE BIOLOGY (FULLY VERIFIED)
+VALIDATION REPORT
+================================================================================
+
+Date: 2026-08-13 15:17:02
+Samples: 178
+Method: Density-based regions + FDR-corrected marker validation
+
+REGIONS
+--------------------------------------------------------------------------------
+  Region_1 (Core): 45 samples (25.3%)
+  Region_2: 44 samples (24.7%)
+  Region_3: 44 samples (24.7%)
+  Region_4 (Periphery): 45 samples (25.3%)
+
+S4 VALIDATION (FDR CORRECTED)
+--------------------------------------------------------------------------------
+S4 samples: 36 (20.2%)
+Significant markers: 12/20 (FDR < 0.05)
+
+Marker expression (S4 vs Non-S4):
+  ✅ TP63: FC = 1.69, FDR p = 0.007111, Cohen's d = 0.734
+  ✅ KRT5: FC = 1.56, FDR p = 0.003025, Cohen's d = 0.703
+  ✅ KRT6A: FC = 1.82, FDR p = 0.000001, Cohen's d = 1.145
+  ❌ KRT6B: FC = 1.13, FDR p = 0.165816, Cohen's d = 0.248
+  ✅ KRT14: FC = 1.84, FDR p = 0.004648, Cohen's d = 0.751
+  ✅ KRT17: FC = 1.23, FDR p = 0.000106, Cohen's d = 0.713
+  ✅ PDX1: FC = 0.74, FDR p = 0.000024, Cohen's d = -1.080
+  ✅ FOXA2: FC = 0.87, FDR p = 0.006304, Cohen's d = -0.526
+  ✅ SOX9: FC = 1.06, FDR p = 0.011158, Cohen's d = 0.386
+  ✅ REG1A: FC = 0.81, FDR p = 0.039675, Cohen's d = -0.410
+  ❌ REG3A: FC = 0.76, FDR p = 0.070223, Cohen's d = -0.341
+  ❌ REG4: FC = 0.82, FDR p = 0.163162, Cohen's d = -0.302
+  ✅ CHGA: FC = 0.74, FDR p = 0.003025, Cohen's d = -0.607
+  ✅ BHLHA15: FC = 0.77, FDR p = 0.019139, Cohen's d = -0.375
+  ❌ CTRC: FC = 0.71, FDR p = 0.057315, Cohen's d = -0.349
+  ❌ CPA1: FC = 0.79, FDR p = 0.141937, Cohen's d = -0.264
+  ❌ CPA2: FC = 0.75, FDR p = 0.070223, Cohen's d = -0.323
+  ❌ AMY2A: FC = 0.75, FDR p = 0.163162, Cohen's d = -0.237
+  ✅ AMY2B: FC = 0.69, FDR p = 0.006304, Cohen's d = -0.478
+  ❌ PRSS1: FC = 0.80, FDR p = 0.060481, Cohen's d = -0.347
+
+GRADIENT ANALYSIS
+--------------------------------------------------------------------------------
+Top marker gradients with S4:
+  KRT6A: corr_S4 = 0.420, p = 0.000000
+  KRT14: corr_S4 = 0.290, p = 0.000085
+  TP63: corr_S4 = 0.284, p = 0.000120
+  KRT17: corr_S4 = 0.277, p = 0.000185
+  KRT5: corr_S4 = 0.273, p = 0.000226
+
+HALLMARK PATHWAYS
+--------------------------------------------------------------------------------
+Top hallmarks per region:
+  Region_1 (Core): HALLMARK_PI3K_AKT_MTOR_SIGNALING, HALLMARK_PROTEIN_SECRETION, HALLMARK_APOPTOSIS
+  Region_2: HALLMARK_PI3K_AKT_MTOR_SIGNALING, HALLMARK_PROTEIN_SECRETION, HALLMARK_INTERFERON_ALPHA_RESPONSE
+  Region_3: HALLMARK_PROTEIN_SECRETION, HALLMARK_PI3K_AKT_MTOR_SIGNALING, HALLMARK_APOPTOSIS
+  Region_4 (Periphery): HALLMARK_PROTEIN_SECRETION, HALLMARK_PI3K_AKT_MTOR_SIGNALING, HALLMARK_MYC_TARGETS_V1
+
+VALIDATION STATUS
+--------------------------------------------------------------------------------
+[OK] State space loaded (178 samples)
+[OK] Regions defined (4 regions)
+[OK] Hallmark scores loaded (50 pathways)
+[OK] Marker expression loaded (20 markers)
+[OK] Sample alignment verified
+[OK] Region biology computed
+[OK] S4 biology validated (FDR corrected)
+[OK] Gradient analysis completed
+[OK] Visualizations generated
+[OK] All outputs saved
+
+KEY FINDINGS
+--------------------------------------------------------------------------------
+- S4 = Basal-like: 12/20 markers significant
+- Strongest markers: KRT14 (FC=1.84), KRT6A (FC=1.82), TP63 (FC=1.69), KRT5 (FC=1.56), KRT17 (FC=1.23)
+
+RECOMMENDATION
+--------------------------------------------------------------------------------
+Proceed to X5 (Reprogramming)

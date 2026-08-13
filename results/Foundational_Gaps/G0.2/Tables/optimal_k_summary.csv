@@ -1,0 +1,6 @@
+method,optimal_k
+Elbow,6
+Silhouette,2
+Gap_Statistic,1
+Bootstrap_Stability,2
+Consensus,2

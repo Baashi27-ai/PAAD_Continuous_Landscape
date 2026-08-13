@@ -1,0 +1,74 @@
+
+================================================================================
+X3 — DRUG PERTURBATION ANALYSIS
+VALIDATION REPORT
+================================================================================
+
+Date: 2026-08-13 15:08:51
+
+DATA SOURCES
+--------------------------------------------------------------------------------
+CCLE PDAC cell lines: 65
+CCLE PDAC expression: 19215 genes × 52 cell lines
+PRISM PDAC drug response: 6562 drugs × 42 cell lines
+Common cell lines: 42
+Alignment status: ✅ PASSED
+
+AXES
+--------------------------------------------------------------------------------
+  Proliferation: 5 genes
+  EMT: 6 genes
+  Immune: 7 genes
+  Hypoxia: 5 genes
+  DNA_Repair: 7 genes
+  PI3K_AKT: 6 genes
+  KRAS: 7 genes
+  EGFR: 3 genes
+
+DRUG-AXIS CORRELATIONS
+--------------------------------------------------------------------------------
+Total correlations: 52496
+Number of drugs: 6562
+Number of axes: 8
+
+DRUG PERTURBATIONS
+--------------------------------------------------------------------------------
+Total drugs: 6562
+Force magnitude range: [0.0044, 0.8599]
+Force magnitude mean: 0.2655
+Force magnitude std: 0.1389
+
+TOP 10 DRUGS
+--------------------------------------------------------------------------------
+  3852. MINAPRINE (BRD:BRD-K02867583-300-08-9): magnitude = 0.8599
+  3749. MERICITABINE (BRD:BRD-K69726595-001-01-2...: magnitude = 0.8403
+  6493. ZACOPRIDE (BRD:BRD-A65615053-003-02-2): magnitude = 0.7988
+  2659. GAL-021 (BRD:BRD-K00003410-001-01-9): magnitude = 0.7764
+  865. BAY-K-8644-(S)-(-) (BRD:BRD-K14329163-00...: magnitude = 0.7712
+  6438. WZ-4002 (BRD:BRD-K72420232-001-12-3): magnitude = 0.7633
+  899. BENDAZAC (BRD:BRD-K19515365-001-02-6): magnitude = 0.7619
+  5770. TANAPROGET (BRD:BRD-K99604664-001-01-1): magnitude = 0.7583
+  2115. DROXIDOPA (BRD:BRD-K20372197-001-03-1): magnitude = 0.7508
+  4488. PANCURONIUM (BRD:BRD-K50817623-303-05-7): magnitude = 0.7450
+
+VALIDATION STATUS
+--------------------------------------------------------------------------------
+[OK] CCLE sample info loaded
+[OK] PDAC cell lines filtered
+[OK] CCLE expression loaded
+[OK] PRISM drug response loaded
+[OK] Drug-axis correlations computed
+[OK] Drug perturbation vectors computed
+[OK] Visualizations generated
+[OK] All outputs saved
+
+IMPORTANT LIMITATIONS
+--------------------------------------------------------------------------------
+1. These are COMPUTATIONAL predictions based on cell line data
+2. Cell line responses ≠ patient responses
+3. Requires experimental validation
+4. Should be interpreted as "candidate perturbations" not "drug forces"
+
+RECOMMENDATION
+--------------------------------------------------------------------------------
+Proceed to X4 (Landscape Biology)

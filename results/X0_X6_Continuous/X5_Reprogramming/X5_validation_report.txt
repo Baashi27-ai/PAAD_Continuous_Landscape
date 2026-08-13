@@ -1,0 +1,68 @@
+
+================================================================================
+X5 — CANDIDATE PERTURBATION ANALYSIS
+VALIDATION REPORT
+================================================================================
+
+Date: 2026-08-13 15:21:51
+Drugs analyzed: 6562
+
+DATA SOURCES
+--------------------------------------------------------------------------------
+State space: 178 samples
+Energy: 178 samples (aligned)
+Drug forces: 6562 drugs
+Alignment status: ✅ PASSED
+
+PERTURBATION SCORES
+--------------------------------------------------------------------------------
+Score range: [0.0000, 1.0000]
+Score mean: 0.3692
+Score std: 0.1645
+
+TOP 10 CANDIDATE PERTURBING DRUGS
+--------------------------------------------------------------------------------
+  1. MINAPRINE (BRD:BRD-K02867583-300-08-9): score = 1.0000, force = 0.8599
+  2. MERICITABINE (BRD:BRD-K69726595-001-01-2): score = 0.9847, force = 0.8403
+  6. WZ-4002 (BRD:BRD-K72420232-001-12-3): score = 0.9773, force = 0.7633
+  9. DROXIDOPA (BRD:BRD-K20372197-001-03-1): score = 0.9607, force = 0.7508
+  4. GAL-021 (BRD:BRD-K00003410-001-01-9): score = 0.9572, force = 0.7764
+  10. PANCURONIUM (BRD:BRD-K50817623-303-05-7): score = 0.9426, force = 0.7450
+  5. BAY-K-8644-(S)-(-) (BRD:BRD-K14329163-001-03-9): score = 0.9415, force = 0.7712
+  8. TANAPROGET (BRD:BRD-K99604664-001-01-1): score = 0.9393, force = 0.7583
+  3. ZACOPRIDE (BRD:BRD-A65615053-003-02-2): score = 0.9318, force = 0.7988
+  21. DIMERCAPTOSUCCINIC-ACID (BRD:BRD-K88701661-001-02-...: score = 0.9264, force = 0.7035
+
+PERTURBATION MECHANISM
+--------------------------------------------------------------------------------
+Mean displacement range: [0.0022, 0.4300]
+Mean energy change range: [-0.1204, 0.1959]
+S4 alignment range: [-1.0000, 1.0000]
+
+TOP 25% VS BOTTOM 25% COMPARISON
+--------------------------------------------------------------------------------
+Top 25% mean score: 0.5877
+Bottom 25% mean score: 0.1702
+Difference: 0.4175
+
+VALIDATION STATUS
+--------------------------------------------------------------------------------
+[OK] State space loaded
+[OK] Energy data loaded and aligned
+[OK] Drug force vectors loaded
+[OK] Drug-induced shifts computed (per-tumor displacement fixed)
+[OK] Candidate perturbation scores computed
+[OK] Top candidates identified
+[OK] Visualizations generated
+[OK] All outputs saved
+
+IMPORTANT LIMITATIONS
+--------------------------------------------------------------------------------
+1. These are COMPUTATIONAL predictions based on cell line data
+2. "Perturbation" refers to landscape movement, not biological reprogramming
+3. Requires experimental validation in patient-derived models
+4. Cell line responses ≠ patient responses
+
+RECOMMENDATION
+--------------------------------------------------------------------------------
+Proceed to X6 (Clinical Translation)

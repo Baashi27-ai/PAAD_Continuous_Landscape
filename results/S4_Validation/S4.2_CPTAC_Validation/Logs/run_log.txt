@@ -1,0 +1,49 @@
+[2026-08-11 08:39:55] ================================================================================
+[2026-08-11 08:39:55] S4.2 — CPTAC EXTERNAL VALIDATION (WORKING)
+[2026-08-11 08:39:55] ================================================================================
+[2026-08-11 08:39:55] 
+[1] Loading TCGA reference...
+[2026-08-11 08:39:55]     TCGA S4: 36/178 (20.2%)
+[2026-08-11 08:39:56] 
+[2] Loading CPTAC data...
+[2026-08-11 08:39:56]     CPTAC patient clinical: (140, 18)
+[2026-08-11 08:39:56]     CPTAC sample clinical: (140, 26)
+[2026-08-11 08:39:57]     CPTAC expression: (28057, 141)
+[2026-08-11 08:39:57]     Removed Entrez_Gene_Id column, new shape: (28057, 140)
+[2026-08-11 08:39:57]     CPTAC samples: 140
+[2026-08-11 08:39:57] 
+[3] Aligning features...
+[2026-08-11 08:39:57]     Common genes: 5000
+[2026-08-11 08:39:57] 
+[4] Projecting CPTAC...
+[2026-08-11 08:39:57]     CPTAC S4 samples: 25 (17.9%)
+[2026-08-11 08:39:57] 
+[5] Merging with clinical...
+[2026-08-11 08:39:57]     Merged data: (140, 21)
+[2026-08-11 08:39:57]     Matched patients: 140
+[2026-08-11 08:39:57] 
+[6] Extracting survival...
+[2026-08-11 08:39:57]     Survival data: (135, 3)
+[2026-08-11 08:39:57]     S4 with survival: 25
+[2026-08-11 08:39:57]     Other with survival: 110
+[2026-08-11 08:39:57] 
+[7] Survival analysis...
+[2026-08-11 08:39:57]     S4 count: 25, Other count: 110
+[2026-08-11 08:39:57] 
+    Log-rank p-value: 0.0019
+[2026-08-11 08:39:57]     S4 median survival: 9.5 months
+[2026-08-11 08:39:57]     Other median survival: 23.5 months
+[2026-08-11 08:39:57]     Cox failed: 'lower'
+[2026-08-11 08:39:57] 
+[8] Generating visualizations...
+[2026-08-11 08:39:58]     Saved KM curve
+[2026-08-11 08:39:58] 
+[9] Saving results...
+[2026-08-11 08:39:58]     Saved survival summary
+[2026-08-11 08:39:58] 
+[10] Generating validation report...
+[2026-08-11 08:39:58]     Saved validation report
+[2026-08-11 08:39:58] 
+================================================================================
+[2026-08-11 08:39:58] S4.2 — CPTAC EXTERNAL VALIDATION COMPLETE
+[2026-08-11 08:39:58] ================================================================================

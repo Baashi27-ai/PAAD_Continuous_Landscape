@@ -1,0 +1,84 @@
+[2026-08-11 07:31:02] ================================================================================
+[2026-08-11 07:31:02] G0.1 — UMAP STABILITY VALIDATION (PAAD)
+[2026-08-11 07:31:02] ================================================================================
+[2026-08-11 07:31:02] Input file: D:/Baashi/PAAD_Physics_Layer\data/processed/PAAD_fused_matrix.csv
+[2026-08-11 07:31:02] Output dir: D:/Baashi/PAAD_Physics_Layer\GapFixing_PAAD/Phase0_Foundational/G0.1_UMAP_Stability/Results
+[2026-08-11 07:31:02] Number of UMAP runs: 20
+[2026-08-11 07:31:02] Number of clusters (k): 6
+[2026-08-11 07:31:02] ARI threshold for stability: 0.85
+[2026-08-11 07:31:02] 
+[1] Loading PAAD fused matrix...
+[2026-08-11 07:31:03]     Loaded 324 samples x 5060 features
+[2026-08-11 07:31:03]     Standardizing features...
+[2026-08-11 07:31:03]     Final shape: (324, 5060)
+[2026-08-11 07:31:03] 
+[2] PCA reduction (50 components)...
+[2026-08-11 07:31:03]     PCA shape: (324, 50)
+[2026-08-11 07:31:03]     Explained variance: 0.9807
+[2026-08-11 07:31:03] 
+[3] Running UMAP with 20 different seeds...
+[2026-08-11 07:31:31]     Seed   0 OK
+[2026-08-11 07:31:32]     Seed   1 OK
+[2026-08-11 07:31:33]     Seed   2 OK
+[2026-08-11 07:31:34]     Seed   3 OK
+[2026-08-11 07:31:35]     Seed   4 OK
+[2026-08-11 07:31:36]     Seed   5 OK
+[2026-08-11 07:31:36]     Seed   6 OK
+[2026-08-11 07:31:37]     Seed   7 OK
+[2026-08-11 07:31:38]     Seed   8 OK
+[2026-08-11 07:31:39]     Seed   9 OK
+[2026-08-11 07:31:40]     Seed  10 OK
+[2026-08-11 07:31:41]     Seed  11 OK
+[2026-08-11 07:31:42]     Seed  12 OK
+[2026-08-11 07:31:42]     Seed  13 OK
+[2026-08-11 07:31:43]     Seed  14 OK
+[2026-08-11 07:31:44]     Seed  15 OK
+[2026-08-11 07:31:45]     Seed  16 OK
+[2026-08-11 07:31:46]     Seed  17 OK
+[2026-08-11 07:31:47]     Seed  18 OK
+[2026-08-11 07:31:48]     Seed  19 OK
+[2026-08-11 07:31:48] 
+    Completed 20/20 successful runs
+[2026-08-11 07:31:48] 
+[4] Computing Adjusted Rand Index (ARI) matrix...
+[2026-08-11 07:31:48] 
+[5] Computing summary statistics...
+[2026-08-11 07:31:49] 
+    ARI Summary (across 190 pairs):
+[2026-08-11 07:31:49]     Mean ARI:     0.9075
+[2026-08-11 07:31:49]     Std ARI:      0.0757
+[2026-08-11 07:31:49]     Median ARI:   0.9364
+[2026-08-11 07:31:49]     Min ARI:      0.7356
+[2026-08-11 07:31:49]     Max ARI:      0.9914
+[2026-08-11 07:31:49] 
+    Stability Verdict: [PASS] HIGHLY STABLE
+[2026-08-11 07:31:49] 
+[6] Saving results...
+[2026-08-11 07:31:49]     Results saved
+[2026-08-11 07:31:49] 
+[7] Generating figures...
+[2026-08-11 07:31:51]     ARI heatmap saved
+[2026-08-11 07:31:52]     ARI histogram saved
+[2026-08-11 07:31:54]     UMAP comparison saved
+[2026-08-11 07:31:54] 
+[8] Saving embeddings (selected runs)...
+[2026-08-11 07:31:54]     Saved 5 embedding files
+[2026-08-11 07:31:54] 
+================================================================================
+[2026-08-11 07:31:54] G0.1 -- UMAP STABILITY COMPLETE (PAAD)
+[2026-08-11 07:31:54] ================================================================================
+[2026-08-11 07:31:54] 
+FINAL VERDICT: [PASS] HIGHLY STABLE
+[2026-08-11 07:31:54] 
+Results saved to: D:/Baashi/PAAD_Physics_Layer\GapFixing_PAAD/Phase0_Foundational/G0.1_UMAP_Stability/Results
+[2026-08-11 07:31:54] 
+Files generated:
+[2026-08-11 07:31:54]   - Tables/ari_matrix.csv
+[2026-08-11 07:31:54]   - Tables/ari_summary.csv
+[2026-08-11 07:31:54]   - stability_report.txt
+[2026-08-11 07:31:54]   - Figures/ari_heatmap.png
+[2026-08-11 07:31:54]   - Figures/ari_histogram.png
+[2026-08-11 07:31:54]   - Figures/umap_comparison.png
+[2026-08-11 07:31:54]   - Embeddings/umap_run_*.csv
+[2026-08-11 07:31:54] 
+================================================================================

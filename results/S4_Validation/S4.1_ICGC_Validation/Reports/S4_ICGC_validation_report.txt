@@ -1,0 +1,30 @@
+================================================================================
+S4.1 — ICGC EXTERNAL VALIDATION REPORT
+================================================================================
+
+Date: 2026-08-11 08:08:14
+ICGC samples: 396
+Samples with survival data: 0
+S4 samples: 0
+Other samples: 0
+
+--------------------------------------------------------------------------------
+SURVIVAL RESULTS
+--------------------------------------------------------------------------------
+Cox regression: Failed or insufficient samples
+
+--------------------------------------------------------------------------------
+VALIDATION STATUS
+--------------------------------------------------------------------------------
+[WARN] Insufficient samples for log-rank test
+[WARN] Cox regression failed or insufficient samples
+
+--------------------------------------------------------------------------------
+RECOMMENDATION
+--------------------------------------------------------------------------------
+ICGC DOES NOT VALIDATE S4 finding. Investigate why.
+Possible reasons:
+  - ICGC sample size too small
+  - Different patient population
+  - Survival data quality issues
+  - Projection method may need improvement
